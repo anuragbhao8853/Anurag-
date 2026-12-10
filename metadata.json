@@ -1,0 +1,6 @@
+{
+  "name": "ChatLingo",
+  "description": "Real-time AI translator for live WhatsApp notifications, smart replies, and multilingual chat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
